@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c101a">
+  <title>Satvik Pandurangi · Interactive 3D chip</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f1f6ff;
+      --muted: #b5c2d7;
+      --mint: #91f5ce;
+      --copper: #f3b47d;
+      --line: #344a5f;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      background: #0c101a;
+      color: var(--ink);
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+    main { width: min(100% - 2rem, 70rem); margin-block: 2rem; }
+    .banner {
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+      align-items: center;
+      border: 1px solid #416278;
+      border-radius: 1.5rem;
+      background:
+        radial-gradient(ellipse at 80% 25%, #2352599e, transparent 55%),
+        radial-gradient(ellipse at 72% 100%, #25234b, transparent 58%),
+        linear-gradient(140deg, #111c2c, #101522 57%, #111c2b);
+    }
+    .banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      border-radius: inherit;
+      opacity: .3;
+      background-image:
+        linear-gradient(#526c852b 1px, transparent 1px),
+        linear-gradient(90deg, #526c852b 1px, transparent 1px);
+      background-size: 1.5rem 1.5rem;
+    }
+    .intro { padding: 2.5rem 0 2.5rem clamp(1.5rem, 5vw, 4rem); }
+    .discipline {
+      display: flex;
+      align-items: baseline;
+      gap: .65rem;
+      color: var(--mint);
+      margin: 0 0 1.2rem;
+      font: 700 .8rem/1.5 ui-monospace, Consolas, monospace;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+    .discipline::before { content: "●"; font-size: .55em; }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.5rem, 6.5vw, 5.2rem);
+      font-weight: 800;
+      line-height: .92;
+      letter-spacing: -.067em;
+    }
+    h1 span { display: block; }
+    h1 span + span { color: #c4fae7; }
+    .focus { margin: 1.35rem 0 0; color: var(--muted); }
+    .viewer { min-width: 0; padding: 1.15rem 1.25rem 1.35rem 0; }
+    .stage {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 100%;
+      height: clamp(17.5rem, 36vw, 25rem);
+      overflow: hidden;
+      border-radius: .8rem;
+      perspective: 820px;
+      cursor: grab;
+      touch-action: none;
+      user-select: none;
+    }
+    .stage:active { cursor: grabbing; }
+    :focus-visible { outline: 2px solid var(--mint); outline-offset: 4px; }
+    .stage::before {
+      content: "";
+      position: absolute;
+      width: 95%;
+      height: 70%;
+      border: 1px solid #89efd530;
+      border-radius: 50%;
+      transform: rotate(-24deg) scale(.9);
+      box-shadow: 0 0 2rem #3cc0b319;
+    }
+    .orbit {
+      --pitch: 54deg;
+      --yaw: -34deg;
+      --lid-light: 127deg;
+      position: relative;
+      width: min(61%, 18.5rem);
+      aspect-ratio: 1;
+      transform: rotateX(var(--pitch)) rotateZ(var(--yaw));
+      transform-style: preserve-3d;
+      pointer-events: none;
+    }
+    .box {
+      --elevation: 0px;
+      position: absolute;
+      inset: 50% auto auto 50%;
+      width: var(--size);
+      aspect-ratio: 1;
+      transform: translate3d(-50%, -50%, var(--elevation));
+      transform-style: preserve-3d;
+      transition: transform .38s cubic-bezier(.2, .7, .3, 1);
+    }
+    .top {
+      position: absolute;
+      inset: 0;
+      transform: translateZ(var(--depth));
+      border: 1px solid var(--rim);
+      background: var(--top);
+    }
+    .face { position: absolute; background: var(--side); border: 1px solid var(--rim); }
+    .north, .south { left: 0; width: 100%; height: var(--depth); }
+    .west, .east { top: 0; height: 100%; width: var(--depth); }
+    .north { top: 0; transform-origin: top; transform: rotateX(90deg); }
+    .south { bottom: 0; transform-origin: bottom; transform: rotateX(-90deg); }
+    .west { left: 0; transform-origin: left; transform: rotateY(-90deg); }
+    .east { right: 0; transform-origin: right; transform: rotateY(90deg); }
+    .board {
+      --size: 100%;
+      --depth: 6px;
+      --rim: #56746c;
+      --top: linear-gradient(135deg, #21483d, #102c2b);
+      --side: linear-gradient(90deg, #142725, #3d6351);
+    }
+    .substrate {
+      --size: 77%;
+      --depth: 7px;
+      --elevation: 7px;
+      --rim: #8d9b60;
+      --top: linear-gradient(135deg, #466047, #253d32 68%, #344737);
+      --side: linear-gradient(110deg, #7b7850, #424b35 74%);
+    }
+    .heat-spreader {
+      --size: 61%;
+      --depth: 13px;
+      --elevation: 15px;
+      --rim: #b4bcbf;
+      --top:
+        repeating-linear-gradient(0deg, #fbfdff14 0 1px, #26333b0c 1px 2px, transparent 2px 4px),
+        linear-gradient(var(--lid-light), #8f9da2 0%, #b8c5c8 21%, #e3e7e7 47%, #a1afb4 73%, #cdd5d5 100%);
+      --side: linear-gradient(0deg, #4c5960, #849298 54%, #bac3c4 89%, #e2e7e6);
+    }
+    .heat-spreader .top {
+      display: grid;
+      place-content: center;
+      gap: .12em;
+      border: 0;
+      border-radius: 7%;
+      box-shadow:
+        inset 0 0 0 1px #e9eded,
+        inset -2px -3px 1px #526167a0,
+        inset 2px 3px 2px #f8fafa8c,
+        0 0 1px #24343d;
+      color: #3d4a4e;
+      text-align: center;
+      text-shadow: 0 1px 0 #ebf0f0ac;
+      font: 700 clamp(.55rem, 1.3vw, .96rem)/1.1 ui-monospace, Consolas, monospace;
+      letter-spacing: .12em;
+    }
+    .heat-spreader small {
+      border-top: 1px solid #49565b62;
+      padding-top: .38em;
+      font-size: .64em;
+    }
+    .heat-spreader .top::before {
+      content: "";
+      position: absolute;
+      top: 12%;
+      left: 12%;
+      width: 5%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: #69777b;
+      box-shadow: inset 0 1px 1px #475458, 0 1px 0 #faeeee86;
+    }
+    .die {
+      --size: 31%;
+      --depth: 4px;
+      --elevation: 14px;
+      --rim: #a3a4bb;
+      --top: linear-gradient(135deg, #3b3d60 0%, #625364 37%, #394f5c 68%, #252f3e 100%);
+      --side: linear-gradient(150deg, #363c57, #69687e);
+    }
+    .stage[data-exploded="true"] .substrate { --elevation: 24px; }
+    .stage[data-exploded="true"] .die { --elevation: 51px; }
+    .stage[data-exploded="true"] .heat-spreader { --elevation: 95px; }
+    svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .signal-path {
+      stroke-dasharray: 28 250;
+      animation: signal 4.5s linear infinite;
+    }
+    @keyframes signal { to { stroke-dashoffset: -278; } }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .5rem;
+    }
+    button {
+      min-height: 2.75rem;
+      padding: .4rem .7rem;
+      border: 1px solid var(--line);
+      border-radius: .55rem;
+      background: #162232;
+      color: var(--ink);
+      font: inherit;
+      font-size: .86rem;
+      cursor: pointer;
+    }
+    button:hover, button[aria-pressed="true"] { border-color: var(--mint); color: var(--mint); }
+    .help { margin: .75rem .25rem 0; color: var(--muted); text-align: center; font-size: .8rem; }
+    .back { display: inline-block; color: var(--mint); margin-top: 1rem; }
+    @media (max-width: 760px) {
+      .banner { grid-template-columns: 1fr; }
+      .intro { padding: 1.65rem 1.35rem .1rem; }
+      .viewer { padding: .25rem 1rem 1.15rem; }
+      .stage { height: clamp(16rem, 65vw, 24rem); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .box { transition: none; }
+      .signal-path { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="banner">
+      <header class="intro">
+        <p class="discipline">Electronics &amp; Communication</p>
+        <h1><span>Satvik</span><span>Pandurangi</span></h1>
+        <p class="focus">Core electronics · Digital logic · Signals</p>
+      </header>
+      <section class="viewer" aria-label="Interactive chip model">
+        <div id="chip-stage" class="stage" tabindex="0" role="group" aria-label="3D chip" aria-describedby="viewer-help">
+          <div id="orbit" class="orbit" aria-hidden="true">
+            <div class="box board">
+              <div class="face north"></div><div class="face south"></div><div class="face west"></div><div class="face east"></div>
+              <div class="top">
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <path d="M8 10h19l18 18m19-20v17l-9 9M8 75h16l21-21m47 24H75L60 63m22-51v12L66 40M10 41h15l13 13m3 36V77l11-12m38-22H75L64 55"
+                    fill="none" stroke="#c79365" stroke-width="1.1"/>
+                  <path d="M7 57h17l10-10h15m29 43V78L62 62M26 7v14l21 21m42 17H75L62 46"
+                    fill="none" stroke="#70c6a7" stroke-width="1.1"/>
+                  <g fill="#163136" stroke="#dfaa78" stroke-width="1.1">
+                    <circle cx="8" cy="10" r="2.1"/><circle cx="64" cy="8" r="2.1"/><circle cx="8" cy="75" r="2.1"/>
+                    <circle cx="92" cy="78" r="2.1"/><circle cx="82" cy="12" r="2.1"/><circle cx="10" cy="41" r="2.1"/>
+                    <circle cx="41" cy="90" r="2.1"/><circle cx="90" cy="43" r="2.1"/>
+                  </g>
+                  <path class="signal-path" d="M7 57h17l10-10h27l14 12h14" fill="none" stroke="#c6ffe8" stroke-width="1.2"/>
+                </svg>
+              </div>
+            </div>
+            <div class="box substrate">
+              <div class="face north"></div><div class="face south"></div><div class="face west"></div><div class="face east"></div>
+              <div class="top">
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <defs>
+                    <pattern id="package-contacts" width="5" height="5" patternUnits="userSpaceOnUse">
+                      <circle cx="2.5" cy="2.5" r=".8" fill="#caa77b"/>
+                    </pattern>
+                  </defs>
+                  <rect x="3.5" y="3.5" width="93" height="93" rx="2" fill="none" stroke="#c9c8a7" stroke-opacity=".65"/>
+                  <path d="M9 9h7l-7 7Z" fill="#e0bd7a"/>
+                  <rect x="27" y="27" width="46" height="46" rx="1.5" fill="#172b25" stroke="#8f9d68"/>
+                  <rect x="30" y="30" width="40" height="40" fill="url(#package-contacts)"/>
+                  <path d="M8 28h6m-6 11h6m-6 11h6m-6 11h6m-6 11h6m72-44h6m-6 11h6m-6 11h6m-6 11h6m-6 11h6"
+                    fill="none" stroke="#b8c1b8" stroke-width="4"/>
+                  <path d="M9.5 28h3m-3 11h3m-3 11h3m-3 11h3m-3 11h3m75-44h3m-3 11h3m-3 11h3m-3 11h3m-3 11h3"
+                    fill="none" stroke="#a98358" stroke-width="4"/>
+                </svg>
+              </div>
+            </div>
+            <div class="box die">
+              <div class="face north"></div><div class="face south"></div><div class="face west"></div><div class="face east"></div>
+              <div class="top">
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <defs>
+                    <pattern id="die-cells" width="4" height="3" patternUnits="userSpaceOnUse">
+                      <path d="M0 0h4v3" fill="none" stroke="#ccdbd9" stroke-opacity=".55" stroke-width=".6"/>
+                    </pattern>
+                  </defs>
+                  <path d="M5 5h90v90H5Z" fill="none" stroke="#bdc5d7" stroke-opacity=".65"/>
+                  <path d="M9 9h34v22H9zm0 26h34v22H9zm0 26h34v23H9zm42-52h39v24H51zm0 28h39v20H51zm0 24h39v23H51z"
+                    fill="url(#die-cells)" stroke="#a2a6c0" stroke-width=".6"/>
+                  <path d="M47 9v79h43M9 88h35" fill="none" stroke="#cab0a0" stroke-opacity=".75"/>
+                </svg>
+              </div>
+            </div>
+            <div class="box heat-spreader">
+              <div class="face north"></div><div class="face south"></div><div class="face west"></div><div class="face east"></div>
+              <div class="top"><span>SATVIK</span><small>ECE LAB</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="controls">
+          <button id="rotate-left" type="button">Rotate left</button>
+          <button id="rotate-right" type="button">Rotate right</button>
+          <button id="toggle-layers" type="button" aria-pressed="false">Show layers</button>
+          <button id="reset-view" type="button">Reset view</button>
+        </div>
+        <p id="viewer-help" class="help">Drag the chip or focus it and use the arrow keys.</p>
+      </section>
+    </div>
+    <a class="back" href="https://github.com/satvikpandurangi">Back to GitHub profile</a>
+  </main>
+  <script>
+    const stage = document.getElementById('chip-stage');
+    const orbit = document.getElementById('orbit');
+    const layersButton = document.getElementById('toggle-layers');
+    const initialView = { pitch: 54, yaw: -34 };
+    let pitch = initialView.pitch;
+    let yaw = initialView.yaw;
+    let drag = null;
+
+    function rotate(deltaPitch, deltaYaw) {
+      pitch = Math.max(12, Math.min(76, pitch + deltaPitch));
+      yaw = ((yaw + deltaYaw + 180) % 360 + 360) % 360 - 180;
+      orbit.style.setProperty('--pitch', pitch + 'deg');
+      orbit.style.setProperty('--yaw', yaw + 'deg');
+      const turn = (yaw - initialView.yaw) * Math.PI / 180;
+      orbit.style.setProperty('--lid-light', (127 - Math.sin(turn) * 28) + 'deg');
+    }
+
+    function showLayers(expanded) {
+      stage.dataset.exploded = String(expanded);
+      layersButton.setAttribute('aria-pressed', String(expanded));
+    }
+
+    stage.addEventListener('pointerdown', event => {
+      if (drag || event.button !== 0) return;
+      stage.setPointerCapture(event.pointerId);
+      drag = { id: event.pointerId, x: event.clientX, y: event.clientY };
+    });
+
+    stage.addEventListener('pointermove', event => {
+      if (drag?.id !== event.pointerId) return;
+      rotate((drag.y - event.clientY) * .38, (event.clientX - drag.x) * .48);
+      drag.x = event.clientX;
+      drag.y = event.clientY;
+    });
+
+    stage.addEventListener('lostpointercapture', event => {
+      if (drag?.id === event.pointerId) drag = null;
+    });
+
+    const arrowDirections = {
+      ArrowLeft: [0, -12],
+      ArrowRight: [0, 12],
+      ArrowUp: [8, 0],
+      ArrowDown: [-8, 0],
+    };
+    stage.addEventListener('keydown', event => {
+      if (!Object.hasOwn(arrowDirections, event.key)) return;
+      event.preventDefault();
+      rotate(...arrowDirections[event.key]);
+    });
+
+    document.getElementById('rotate-left').addEventListener('click', () => rotate(0, -18));
+    document.getElementById('rotate-right').addEventListener('click', () => rotate(0, 18));
+    layersButton.addEventListener('click', () => showLayers(layersButton.getAttribute('aria-pressed') === 'false'));
+    document.getElementById('reset-view').addEventListener('click', () => {
+      pitch = initialView.pitch;
+      yaw = initialView.yaw;
+      rotate(0, 0);
+      showLayers(false);
+    });
+  </script>
+</body>
+</html>
