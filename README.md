@@ -17,16 +17,34 @@
 
 ## `01 / ENGINEERING PROFILE`
 
-```yaml
-name: Satvik Pandurangi
-discipline: Electronics and Communication Engineering
-learning_now: [Core electronics, semiconductor devices, digital logic, PCB design]
-next: VLSI fundamentals
-later: Embedded systems
-building: [Android applications, startup web solutions]
+```systemverilog
+module satvik_profile;
+  string role        = "ECE Student & Android/Web Builder";
+  string degree      = "Electronics and Communication Engineering";
+  string coordinates = "Hubballi, Karnataka, India";
+
+  string coreStack [0:5] = '{
+    "KiCad", "ngspice", "Kotlin", "Jetpack Compose",
+    "TypeScript", "JavaScript"
+  };
+
+  string currentQuest [0:4] = '{
+    "Core electronics", "Semiconductor devices", "Digital logic",
+    "Circuit and PCB design", "VLSI fundamentals (next)"
+  };
+
+  string buildZones [0:3] = '{
+    "Circuit simulation", "Android apps",
+    "Offline-first web apps", "Startup web development"
+  };
+
+  string operatingPrinciple = "Turn ambitious ideas into working projects.";
+endmodule
 ```
 
-I use KiCad to see how circuits behave, from MOSFET switching and carry propagation to turning an analog waveform into digital data. On the software side, I use Claude and Codex to prototype and build for Android and the web.
+I build across **core electronics, Android, and the web**. My work spans **KiCad and ngspice simulations** of MOSFET switching, digital adders, and pulse-code modulation, **wearable navigation** with MiBand Navigator, and **offline-first classroom software** with Pocket Pathshala.
+
+> **Current signal** · Building Android apps and working on startup web projects with Claude and Codex while strengthening my core electronics fundamentals. **VLSI is next**, with embedded systems planned for later.
 
 <details>
 <summary><strong>About Me</strong></summary>
