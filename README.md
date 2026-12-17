@@ -103,26 +103,115 @@ I'm currently studying semiconductor devices, digital logic, and PCB design. Alo
 
 ## Tools and technologies
 
-<p align="center">
-  <img alt="KiCad" src="https://img.shields.io/badge/KiCad-334C91?style=for-the-badge&logo=kicad&logoColor=white">
-  <img alt="ngspice" src="https://img.shields.io/badge/ngspice-1B6852?style=for-the-badge">
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-57388A?style=for-the-badge&logo=kotlin&logoColor=white">
-  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-235584?style=for-the-badge&logo=jetpackcompose&logoColor=white">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-236196?style=for-the-badge&logo=typescript&logoColor=white">
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-8A4A38?style=for-the-badge&logo=claude&logoColor=white">
-  <img alt="Codex" src="https://img.shields.io/badge/Codex-23354E?style=for-the-badge">
+### Electronics and PCB design
+
+<p>
+  <img alt="KiCad" src="https://img.shields.io/badge/KiCad-334C91?style=for-the-badge&amp;logo=kicad&amp;logoColor=white">
+  <img alt="ngspice + SPICE" src="https://img.shields.io/badge/ngspice_%2B_SPICE-1B6852?style=for-the-badge">
+  <img alt="74LS logic" src="https://img.shields.io/badge/74LS_logic-185D50?style=for-the-badge">
+  <img alt="ExpressPCB (learning)" src="https://img.shields.io/badge/ExpressPCB_(learning)-795226?style=for-the-badge">
+  <img alt="ESP32" src="https://img.shields.io/badge/ESP32-893D37?style=for-the-badge&amp;logo=espressif&amp;logoColor=white">
+  <img alt="Arduino framework" src="https://img.shields.io/badge/Arduino_framework-116C71?style=for-the-badge&amp;logo=arduino&amp;logoColor=white">
+  <img alt="PlatformIO" src="https://img.shields.io/badge/PlatformIO-185D50?style=for-the-badge&amp;logo=platformio&amp;logoColor=white">
+  <img alt="C" src="https://img.shields.io/badge/C-185D50?style=for-the-badge&amp;logo=c&amp;logoColor=white">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-185D50?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white">
 </p>
 
-| Area | Stack |
-| --- | --- |
-| Circuit design and simulation | KiCad, ngspice, SPICE, 74LS logic. Learning PCB design with KiCad and ExpressPCB. |
-| Electronics prototypes | ESP32, Arduino framework, PlatformIO, C and C++ |
-| Android and mobile | Kotlin, Java, Android Studio, Android SDK, AndroidX, Jetpack Compose, Material 3, Gradle, Capacitor, React Native, Expo, Expo Router, Google Maps integration |
-| Web and browser | HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, React Router, Tailwind CSS, Bootstrap, service workers, progressive web apps, Manifest V3 browser extensions |
-| Backends and app data | Python, Node.js, Express, Fastify, FastAPI, Streamlit, Uvicorn, REST APIs, WebSockets, Socket.IO, PostgreSQL, PL/pgSQL, Supabase, Firebase, Firestore, SQLite, libSQL, IndexedDB |
-| AI, vision, and scientific computing | Claude, Codex, Anthropic SDK, Gemini API, Vertex AI, MediaPipe, OpenCV, ONNX, TensorFlow Lite, scikit-learn, LightGBM, NumPy, pandas, SciPy |
-| Graphics and maps | WebGL, Three.js, React Flow, Recharts, Motion, Leaflet, MapLibre GL JS, GeoPandas, Shapely, OSMnx, geemap, Google Earth Engine |
-| Build, deployment, and testing | Git, GitHub Actions, GitHub Pages, Docker, Docker Compose, Vercel, Render, Cloudflare Workers, Wrangler, Playwright, Vitest, Jest, pytest |
+### Android and mobile
+
+<p>
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-57388A?style=for-the-badge&amp;logo=kotlin&amp;logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-304779?style=for-the-badge">
+  <img alt="Android Studio" src="https://img.shields.io/badge/Android_Studio-1F654D?style=for-the-badge&amp;logo=androidstudio&amp;logoColor=white">
+  <img alt="Android SDK + AndroidX" src="https://img.shields.io/badge/Android_SDK_%2B_AndroidX-304779?style=for-the-badge&amp;logo=android&amp;logoColor=white">
+  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-235584?style=for-the-badge&amp;logo=jetpackcompose&amp;logoColor=white">
+  <img alt="Material 3" src="https://img.shields.io/badge/Material_3-304779?style=for-the-badge&amp;logo=materialdesign&amp;logoColor=white">
+  <img alt="Gradle" src="https://img.shields.io/badge/Gradle-304779?style=for-the-badge&amp;logo=gradle&amp;logoColor=white">
+  <img alt="Capacitor" src="https://img.shields.io/badge/Capacitor-304779?style=for-the-badge&amp;logo=capacitor&amp;logoColor=white">
+  <img alt="React Native" src="https://img.shields.io/badge/React_Native-304779?style=for-the-badge&amp;logo=react&amp;logoColor=white">
+  <img alt="Expo + Expo Router" src="https://img.shields.io/badge/Expo_%2B_Expo_Router-304779?style=for-the-badge&amp;logo=expo&amp;logoColor=white">
+  <img alt="Google Maps integration" src="https://img.shields.io/badge/Google_Maps_integration-304779?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white">
+</p>
+
+### Web and browser
+
+<p>
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-A54737?style=for-the-badge&amp;logo=html5&amp;logoColor=white">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-454E95?style=for-the-badge&amp;logo=css&amp;logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-765400?style=for-the-badge&amp;logo=javascript&amp;logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-236196?style=for-the-badge&amp;logo=typescript&amp;logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-264D78?style=for-the-badge&amp;logo=react&amp;logoColor=white">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-293344?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-53468D?style=for-the-badge&amp;logo=vite&amp;logoColor=white">
+  <img alt="React Router" src="https://img.shields.io/badge/React_Router-264D78?style=for-the-badge&amp;logo=reactrouter&amp;logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-246473?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white">
+  <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-5C4093?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white">
+  <img alt="PWA + service workers" src="https://img.shields.io/badge/PWA_%2B_service_workers-264D78?style=for-the-badge&amp;logo=pwa&amp;logoColor=white">
+  <img alt="Manifest V3 browser extensions" src="https://img.shields.io/badge/Manifest_V3_browser_extensions-264D78?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white">
+</p>
+
+### APIs and storage
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-2A5684?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-2C6743?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white">
+  <img alt="Express" src="https://img.shields.io/badge/Express-225561?style=for-the-badge&amp;logo=express&amp;logoColor=white">
+  <img alt="Fastify" src="https://img.shields.io/badge/Fastify-225561?style=for-the-badge&amp;logo=fastify&amp;logoColor=white">
+  <img alt="FastAPI + Uvicorn" src="https://img.shields.io/badge/FastAPI_%2B_Uvicorn-17665D?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-88414F?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white">
+  <img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-225561?style=for-the-badge">
+  <img alt="WebSockets + Socket.IO" src="https://img.shields.io/badge/WebSockets_%2B_Socket.IO-225561?style=for-the-badge&amp;logo=socketdotio&amp;logoColor=white">
+  <img alt="PostgreSQL + PL/pgSQL" src="https://img.shields.io/badge/PostgreSQL_%2B_PL%2FpgSQL-2C5680?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-25634C?style=for-the-badge&amp;logo=supabase&amp;logoColor=white">
+  <img alt="Firebase + Firestore" src="https://img.shields.io/badge/Firebase_%2B_Firestore-795322?style=for-the-badge&amp;logo=firebase&amp;logoColor=white">
+  <img alt="SQLite + libSQL" src="https://img.shields.io/badge/SQLite_%2B_libSQL-225561?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white">
+  <img alt="IndexedDB" src="https://img.shields.io/badge/IndexedDB-225561?style=for-the-badge">
+</p>
+
+### AI and data science
+
+<p>
+  <img alt="Claude" src="https://img.shields.io/badge/Claude-8A4A38?style=for-the-badge&amp;logo=claude&amp;logoColor=white">
+  <img alt="Codex" src="https://img.shields.io/badge/Codex-23354E?style=for-the-badge">
+  <img alt="Anthropic SDK" src="https://img.shields.io/badge/Anthropic_SDK-704D37?style=for-the-badge&amp;logo=anthropic&amp;logoColor=white">
+  <img alt="Gemini API" src="https://img.shields.io/badge/Gemini_API-3B5490?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white">
+  <img alt="Vertex AI" src="https://img.shields.io/badge/Vertex_AI-3B5490?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=white">
+  <img alt="MediaPipe" src="https://img.shields.io/badge/MediaPipe-704D37?style=for-the-badge">
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-704D37?style=for-the-badge&amp;logo=opencv&amp;logoColor=white">
+  <img alt="ONNX" src="https://img.shields.io/badge/ONNX-704D37?style=for-the-badge&amp;logo=onnx&amp;logoColor=white">
+  <img alt="TensorFlow Lite" src="https://img.shields.io/badge/TensorFlow_Lite-80531F?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white">
+  <img alt="scikit-learn + LightGBM" src="https://img.shields.io/badge/scikit--learn_%2B_LightGBM-704D37?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white">
+  <img alt="NumPy + pandas + SciPy" src="https://img.shields.io/badge/NumPy_%2B_pandas_%2B_SciPy-334F77?style=for-the-badge&amp;logo=numpy&amp;logoColor=white">
+</p>
+
+### Graphics and geospatial
+
+<p>
+  <img alt="WebGL + Three.js" src="https://img.shields.io/badge/WebGL_%2B_Three.js-504574?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white">
+  <img alt="React Flow" src="https://img.shields.io/badge/React_Flow-504574?style=for-the-badge">
+  <img alt="Recharts" src="https://img.shields.io/badge/Recharts-504574?style=for-the-badge">
+  <img alt="Motion" src="https://img.shields.io/badge/Motion-504574?style=for-the-badge">
+  <img alt="Leaflet" src="https://img.shields.io/badge/Leaflet-286342?style=for-the-badge&amp;logo=leaflet&amp;logoColor=white">
+  <img alt="MapLibre GL JS" src="https://img.shields.io/badge/MapLibre_GL_JS-504574?style=for-the-badge&amp;logo=maplibre&amp;logoColor=white">
+  <img alt="GeoPandas + Shapely" src="https://img.shields.io/badge/GeoPandas_%2B_Shapely-504574?style=for-the-badge">
+  <img alt="OSMnx + geemap" src="https://img.shields.io/badge/OSMnx_%2B_geemap-504574?style=for-the-badge">
+  <img alt="Google Earth Engine" src="https://img.shields.io/badge/Google_Earth_Engine-315575?style=for-the-badge&amp;logo=googleearth&amp;logoColor=white">
+</p>
+
+### Build, deployment, and testing
+
+<p>
+  <img alt="Git" src="https://img.shields.io/badge/Git-894238?style=for-the-badge&amp;logo=git&amp;logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-344A63?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white">
+  <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub_Pages-344A63?style=for-the-badge&amp;logo=github&amp;logoColor=white">
+  <img alt="Docker + Docker Compose" src="https://img.shields.io/badge/Docker_%2B_Docker_Compose-245F87?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-293344?style=for-the-badge&amp;logo=vercel&amp;logoColor=white">
+  <img alt="Render" src="https://img.shields.io/badge/Render-344A63?style=for-the-badge&amp;logo=render&amp;logoColor=white">
+  <img alt="Cloudflare Workers + Wrangler" src="https://img.shields.io/badge/Cloudflare_Workers_%2B_Wrangler-875029?style=for-the-badge&amp;logo=cloudflareworkers&amp;logoColor=white">
+  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-344A63?style=for-the-badge">
+  <img alt="Vitest + Jest" src="https://img.shields.io/badge/Vitest_%2B_Jest-4F6030?style=for-the-badge&amp;logo=vitest&amp;logoColor=white">
+  <img alt="pytest" src="https://img.shields.io/badge/pytest-344A63?style=for-the-badge&amp;logo=pytest&amp;logoColor=white">
+</p>
 
 <details>
 <summary><strong>More libraries, integrations, and build tools</strong></summary>
