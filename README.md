@@ -46,34 +46,7 @@ I build across **core electronics, Android, and the web**. My work spans **KiCad
 
 > **Current signal** · Building Android apps and working on startup web projects with Claude and Codex while strengthening my core electronics fundamentals. **VLSI is next**, with embedded systems planned for later.
 
-<details>
-<summary><strong>About Me</strong></summary>
 
-**🔭 I'm currently working on**
-
-Building Android applications and web-based solutions for a startup, while exploring new ideas through hands-on development.
-
-**👯 I'm looking to collaborate on**
-
-Core Electronics, VLSI, Circuit Design, PCB Design and innovative hardware-software projects.
-
-**🤝 I'm looking for help with**
-
-VLSI fundamentals, Semiconductor Devices, Digital Electronics, Circuit Design and PCB Development.
-
-**🌱 I'm currently learning**
-
-Core Electronics, exploring VLSI, KiCad, ExpressPCB and strengthening my programming fundamentals.
-
-**💬 Ask me about**
-
-ECE projects, Circuit Simulation, KiCad, Android Development, Web Technologies and technology building.
-
-**⚡ Fun fact**
-
-I love turning ambitious ideas into working projects — sometimes by writing code, sometimes by connecting circuits, and sometimes by vibe coding.
-
-</details>
 
 ## `02 / SELECTED BUILDS`
 
