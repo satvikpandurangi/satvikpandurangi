@@ -127,7 +127,7 @@ I love turning ambitious ideas into working projects — sometimes by writing co
 ## `04 / 3D CONTRIBUTION BOARD`
 
 <p align="center">
-  <a href="https://github.com/satvikpandurangi#contributions">
+  <a href="https://github.com/satvikpandurangi#js-contribution-activity">
     <img src="./assets/contribution-board.svg" width="1080" alt="Isometric view of 36 weeks of GitHub contributions. Each block represents one day.">
   </a>
 </p>
