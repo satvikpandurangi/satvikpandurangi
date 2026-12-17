@@ -51,17 +51,6 @@
       background-size: 1.5rem 1.5rem;
     }
     .intro { padding: 2.5rem 0 2.5rem clamp(1.5rem, 5vw, 4rem); }
-    .discipline {
-      display: flex;
-      align-items: baseline;
-      gap: .65rem;
-      color: var(--mint);
-      margin: 0 0 1.2rem;
-      font: 700 .8rem/1.5 ui-monospace, Consolas, monospace;
-      letter-spacing: .07em;
-      text-transform: uppercase;
-    }
-    .discipline::before { content: "●"; font-size: .55em; }
     h1 {
       margin: 0;
       font-size: clamp(2.5rem, 6.5vw, 5.2rem);
@@ -69,8 +58,36 @@
       line-height: .92;
       letter-spacing: -.067em;
     }
-    h1 span { display: block; }
-    h1 span + span { color: #c4fae7; }
+    h1 > span { display: block; }
+    h1 .first-name { display: grid; width: max-content; max-width: 100%; }
+    .first-name > span { grid-area: 1 / 1; }
+    .last-name { color: #c4fae7; }
+    .primary-name { animation: primary-name 4s steps(1, end) infinite; }
+    .alias {
+      color: var(--mint);
+      opacity: 0;
+      user-select: none;
+      pointer-events: none;
+      animation: alias-name 4s steps(1, end) infinite;
+    }
+    @keyframes primary-name {
+      0%, 57.5%, 100% { opacity: 1; transform: none; text-shadow: none; }
+      37.5%, 55% {
+        opacity: 1;
+        transform: translateX(3px);
+        text-shadow: -4px -1px #91f5ceb0, 4px 1px #f3b47d99;
+      }
+      40% { opacity: 0; }
+    }
+    @keyframes alias-name {
+      0%, 55%, 100% { opacity: 0; transform: none; text-shadow: none; }
+      40%, 52.5% {
+        opacity: 1;
+        transform: translateX(-4px);
+        text-shadow: -3px -1px #91f5ceb0, 5px 1px #f3b47d99;
+      }
+      42.5% { opacity: 1; transform: none; text-shadow: none; }
+    }
     .focus { margin: 1.35rem 0 0; color: var(--muted); }
     .viewer { min-width: 0; padding: 1.15rem 1.25rem 1.35rem 0; }
     .stage {
@@ -236,7 +253,7 @@
     }
     @media (prefers-reduced-motion: reduce) {
       .box { transition: none; }
-      .signal-path { animation: none; }
+      .signal-path, .primary-name, .alias { animation: none; }
     }
   </style>
 </head>
@@ -244,8 +261,10 @@
   <main>
     <div class="banner">
       <header class="intro">
-        <p class="discipline">Electronics &amp; Communication</p>
-        <h1><span>Satvik</span><span>Pandurangi</span></h1>
+        <h1>
+          <span class="first-name"><span class="primary-name">Satvik</span><span class="alias" aria-hidden="true">7week</span></span>
+          <span class="last-name">Pandurangi</span>
+        </h1>
         <p class="focus">Core electronics · Digital logic · Signals</p>
       </header>
       <section class="viewer" aria-label="Interactive chip model">

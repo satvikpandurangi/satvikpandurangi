@@ -1,225 +1,101 @@
-<!-- ============================================================ -->
-<!-- HERO BANNER -->
-<!-- ============================================================ -->
-<div align="center">
-
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Satvik Pandurangi Banner">
-
-  <a href="https://github.com/satvikpandurangi">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Electronics+%26+Communication+Engineering;Embedded+Systems+%2B+IoT+Builder;Android+Developer;KiCad+%26+Circuit+Simulation;Open+Source+%7C+Real-World+Engineering" alt="Typing SVG" />
+  <a href="https://satvikpandurangi.github.io/satvikpandurangi/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ece-header-still.png">
+      <img src="./assets/ece-header.gif" width="1080" alt="Satvik Pandurangi · Open the interactive 3D processor">
+    </picture>
   </a>
 </p>
 
-</div>
+<p align="center"><a href="https://satvikpandurangi.github.io/satvikpandurangi/">Rotate the processor in 3D</a></p>
 
-<!-- ============================================================ -->
-<!-- ABOUT ME -->
-<!-- ============================================================ -->
+<p align="center">
+  <a href="#circuit-lab">Circuit Lab</a> · <a href="#android-and-web">Android &amp; Web</a> · <a href="#learning-roadmap">Learning Roadmap</a> · <a href="#about-me">About Me</a> · <a href="#connect">Connect</a>
+</p>
+
+I'm an **Electronics and Communication Engineering student** building a foundation in core electronics. My KiCad projects span transistor switching, digital logic, and signal conversion. I also build Android apps and web software with Claude and Codex.
+
+## Circuit Lab
+
+### [4-bit Ripple Carry Adder](https://github.com/satvikpandurangi/4bit-Ripple-Carry-Full-Adder-Simulation-Kicad)
+
+I cascaded four full-adder stages with 74LS-series gates and traced the carry in KiCad. The documented test shows `0101 + 0011 = 1000` in the transient simulation.
+
+`KiCad` · `ngspice` · `74LS logic`
+
+<details>
+<summary>View the schematic and simulation output</summary>
+
+[![4-bit ripple carry adder schematic in KiCad](https://raw.githubusercontent.com/satvikpandurangi/4bit-Ripple-Carry-Full-Adder-Simulation-Kicad/main/4bit_Adder_Schematic.png)](https://github.com/satvikpandurangi/4bit-Ripple-Carry-Full-Adder-Simulation-Kicad/blob/main/4bit_Adder_Schematic.png)
+
+[![KiCad transient simulation output for the 4-bit adder](https://raw.githubusercontent.com/satvikpandurangi/4bit-Ripple-Carry-Full-Adder-Simulation-Kicad/main/4bit_Adder_Output.png)](https://github.com/satvikpandurangi/4bit-Ripple-Carry-Full-Adder-Simulation-Kicad/blob/main/4bit_Adder_Output.png)
+
+</details>
+
+### [Pulse Code Modulation](https://github.com/satvikpandurangi/Pulse-Code-Modulation-Simulation-kicad)
+
+I modeled how a sine wave becomes a 3-bit signal, from a MOSFET sample-and-hold stage through quantization and encoding. [View the waveforms](https://github.com/satvikpandurangi/Pulse-Code-Modulation-Simulation-kicad/blob/main/PCM_Output.png).
+
+`KiCad` · `ngspice` · `signal processing`
+
+### [MOSFET as a Switch](https://github.com/satvikpandurangi/MOSFET-As-Switch-Kicad-Simulation)
+
+I used a pulsed gate input and transient SPICE analysis to observe how an N-channel MOSFET switches a resistive load.
+
+`KiCad` · `ngspice` · `semiconductor devices`
+
+## Android and Web
+
+### [MiBand Navigator](https://github.com/satvikpandurangi/MiBandNavigator)
+
+A Kotlin app that turns Google Maps directions into dot-matrix arrows and compact alerts for older Xiaomi and Amazfit bands. [Try the Android release](https://github.com/satvikpandurangi/MiBandNavigator/releases/latest) · [See the band display](https://github.com/satvikpandurangi/MiBandNavigator/blob/master/Band_Notification_Preview.jpeg).
+
+### [Pocket Pathshala](https://github.com/satvikpandurangi/PocketPathshala)
+
+Offline-first maths practice for shared phones. A local classroom hub helps teachers see which misconceptions students are getting stuck on. [See the mobile and teacher interfaces](https://github.com/satvikpandurangi/PocketPathshala/blob/main/docs/design/interface-system-v1.png).
+
+### [Snap Vanish](https://github.com/satvikpandurangi/snap-vanish)
+
+A browser extension that uses on-device hand tracking and a microphone cue to trigger a GPU particle effect during video calls.
+
+## Learning Roadmap
+
+| Stage | Focus |
+| --- | --- |
+| **Now** | Core electronics, semiconductor devices, digital logic, and PCB design fundamentals |
+| **Next** | Start with VLSI fundamentals and build up to introductory digital IC design |
+| **Later** | Apply those foundations to embedded systems |
+
+**Tools I work with** · KiCad, ngspice, Kotlin, Jetpack Compose, TypeScript, Claude, and Codex
 
 ## About Me
 
-I'm an Electronics & Communication Engineering student based in Hubballi, Karnataka, building projects to develop real-world engineering skills rather than just studying theory.
-I'm not chasing trends — each repository reflects something I actually wanted to learn: how a transistor switches, how analog signals get digitized, how to bridge a phone app and a wearable that was never designed to talk to it.
+**🔭 I'm currently working on**
 
-<!-- ============================================================ -->
-<!-- CURRENT INTERESTS -->
-<!-- ============================================================ -->
+Building Android applications and web-based solutions for a startup, while exploring new ideas through hands-on development.
 
-## Current Interests
+**👯 I'm looking to collaborate on**
 
-```
-🔌 Embedded Systems     →  ESP32, sensor-driven automation
-📡 IoT                  →  Real-time monitoring & actuation
-📱 Android Development  →  Kotlin, Jetpack Compose, system services
-🧠 AI (exploring)       →  Applied AI in civic-tech, not a primary focus
-⚡ Circuit Design        →  KiCad schematic capture & SPICE simulation
-🌐 Open Source          →  Public, documented, reproducible projects
-```
+Core Electronics, VLSI, Circuit Design, PCB Design and innovative hardware-software projects.
 
-<!-- ============================================================ -->
-<!-- TECH STACK -->
-<!-- ============================================================ -->
+**🤝 I'm looking for help with**
 
-<h2 align="center">🛠️ Tech Stack</h2>
+VLSI fundamentals, Semiconductor Devices, Digital Electronics, Circuit Design and PCB Development.
 
-<table align="center">
-<tr>
-<td align="center">
+**🌱 I'm currently learning**
 
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,kotlin,python,typescript" />
-</p>
+Core Electronics, exploring VLSI, KiCad, ExpressPCB and strengthening my programming fundamentals.
 
-### Embedded & Hardware
-<p>
-  <img src="https://skillicons.dev/icons?i=arduino" />
-</p>
+**💬 Ask me about**
 
-<!-- Custom badges -->
-<p>
-  <img src="https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white"/>
-  <img src="https://img.shields.io/badge/KiCad-314CB6?style=for-the-badge&logo=kicad&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ngspice-006400?style=for-the-badge"/>
-</p>
+ECE projects, Circuit Simulation, KiCad, Android Development, Web Technologies and technology building.
 
-</td>
+**⚡ Fun fact**
 
-<td align="center">
-
-### Mobile
-<p>
-  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin" />
-</p>
-
-### AI / Web
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs" />
-</p>
-
-### Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-</p>
-
-</td>
-</tr>
-</table>
-
-<!-- ============================================================ -->
-<!-- GITHUB ANALYTICS -->
-<!-- ============================================================ -->
-
-## GitHub Analytics
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=satvikpandurangi&show_icons=true&theme=github_dark&hide_border=true" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=satvikpandurangi&layout=compact&theme=github_dark&hide_border=true" height="180"/>
-</p>
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=satvikpandurangi&color=58a6ff&style=flat&label=Profile+Views" />
-</div>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=satvikpandurangi&theme=github-dark" width="65%" />
-</p>
-
-<!-- ============================================================ -->
-<!-- FEATURED PROJECTS -->
-<!-- ============================================================ -->
-
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-**🧭 [MiBand Navigator](https://github.com/satvikpandurangi/MiBandNavigator)**
-
-Android system-integration app that intercepts Google Maps navigation notifications and reformats them — including dot-matrix arrows — into turn-by-turn alerts for legacy Xiaomi Mi Bands and Amazfit trackers.
-
-`Kotlin` `Jetpack Compose` `NotificationListenerService`
-
-</td>
-<td width="50%">
-
-**🏛️ [SarkarSeva](https://github.com/satvikpandurangi/sarkarseva)**
-
-AI-powered, multilingual civic-services portal that simplifies government procedures, document checklists, and schemes for everyday citizens of India.
-
-`TypeScript` `React` `Gemini API` `Vite`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**🌬️ [AirQuality Smart Window](https://github.com/satvikpandurangi/AirQuality-Smart-Window)**
-
-IoT-enabled automated sliding window prototype that monitors air quality and controls ventilation using an ESP32, MQ gas sensor, and L298N motor driver with rack-and-pinion actuation.
-
-`C++` `ESP32` `IoT` `Embedded Systems`
-
-</td>
-<td width="50%">
-
-**🔌 [MOSFET as a Switch](https://github.com/satvikpandurangi/MOSFET-As-Switch-Kicad-Simulation)**
-
-KiCad SPICE simulation demonstrating the switching characteristics and transient response of an N-Channel MOSFET.
-
-`KiCad` `ngspice` `Circuit Simulation`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**📡 [PCM Simulation](https://github.com/satvikpandurangi/Pulse-Code-Modulation-Simulation-kicad)**
-
-Full Pulse Code Modulation pipeline in KiCad — sampling, quantization, and 3-bit digital encoding of an analog signal.
-
-`KiCad` `ngspice` `Signal Processing`
-
-</td>
-<td width="50%">
-
-**➕ [4-Bit Ripple Carry Adder](https://github.com/satvikpandurangi/4bit-Ripple-Carry-Full-Adder-Simulation-Kicad)**
-
-Discrete 74LS-series logic gate simulation of a 4-bit Ripple Carry Adder, demonstrating cascaded binary arithmetic and carry propagation.
-
-`KiCad` `74LS Logic` `Digital Electronics`
-
-</td>
-</tr>
-</table>
-
-<!-- ============================================================ -->
-<!-- ENGINEERING JOURNEY -->
-<!-- ============================================================ -->
-
-## Engineering Journey
-
-```
-Electronics & Circuit Theory
-        ↓
-Digital Logic & Signal Processing   (Adder · PCM · MOSFET switching)
-        ↓
-Embedded Systems                    (ESP32 · sensors · actuation)
-        ↓
-IoT Integration                     (Air Quality Smart Window)
-        ↓
-Android Development                 (MiBand Navigator)
-        ↓
-Applied AI                          (SarkarSeva)
-```
-
-<!-- ============================================================ -->
-<!-- ACHIEVEMENTS / PUBLICATIONS / PHOTOGRAPHY -->
-<!-- ============================================================ -->
-
-
-<!-- ============================================================ -->
-<!-- CONNECT -->
-<!-- ============================================================ -->
+I love turning ambitious ideas into working projects — sometimes by writing code, sometimes by connecting circuits, and sometimes by vibe coding.
 
 ## Connect
 
-<div align="center">
+I'm open to collaborating on circuit simulations, PCB design, and hardware–software projects. If you're learning core electronics too, I'd like to hear what you're working on.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/satvik-pandurangi-702bba384)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/satvik_pandurangi)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://satviktheshutterbug.unaux.com/)
-
-</div>
-
-<!-- ============================================================ -->
-<!-- FOOTER -->
-<!-- ============================================================ -->
-
-<div align="center">
-
-<sub>Designed & engineered by Satvik Pandurangi · Electronics & Communication Engineering</sub>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/satvik-pandurangi-702bba384) · [Instagram](https://www.instagram.com/satvik_pandurangi/) · [Pinterest](https://www.pinterest.com/satvikpandurangi/) · [Email](mailto:satvikpandurangi07@gmail.com)
