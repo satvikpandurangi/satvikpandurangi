@@ -15,40 +15,44 @@
   <a href="https://github.com/satvikpandurangi?tab=repositories"><img alt="Browse all repositories" src="https://img.shields.io/badge/REPOSITORIES-4F4994?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
-## `01 / ENGINEERING PROFILE`
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ece-typing-still.png">
+    <img src="./assets/ece-typing.gif" width="900" alt="Core electronics · Circuit simulation · Android development">
+  </picture>
+</p>
+
+<a name="01--engineering-profile"></a>
+
+## Circuits and software
 
 ```systemverilog
-module satvik_profile;
-  string role        = "ECE Student & Android/Web Builder";
-  string degree      = "Electronics and Communication Engineering";
-  string coordinates = "Hubballi, Karnataka, India";
+package satvik_notebook;
+  localparam string STUDY = "Electronics and Communication Engineering";
+  localparam string BASE  = "Hubballi, Karnataka, India";
+  localparam string ROLE  = "ECE student building Android and web apps";
 
-  string coreStack [0:5] = '{
-    "KiCad", "ngspice", "Kotlin", "Jetpack Compose",
-    "TypeScript", "JavaScript"
+  localparam string REGULAR_TOOLS [0:3] = '{
+    "KiCad", "ngspice", "Kotlin", "TypeScript"
   };
 
-  string currentQuest [0:4] = '{
-    "Core electronics", "Semiconductor devices", "Digital logic",
-    "Circuit and PCB design", "VLSI fundamentals (next)"
+  localparam string LEARNING_PATH [0:2] = '{
+    "Core electronics now", "VLSI fundamentals next", "Embedded systems later"
   };
 
-  string buildZones [0:3] = '{
-    "Circuit simulation", "Android apps",
-    "Offline-first web apps", "Startup web development"
+  localparam string PROJECT_WORK [0:2] = '{
+    "Circuit simulations", "Android apps", "Startup web projects"
   };
 
-  string operatingPrinciple = "Turn ambitious ideas into working projects.";
-endmodule
+  localparam string PRACTICE = "Prototype an idea and check how it behaves.";
+endpackage
 ```
 
-I build across **core electronics, Android, and the web**. My work spans **KiCad and ngspice simulations** of MOSFET switching, digital adders, and pulse-code modulation, **wearable navigation** with MiBand Navigator, and **offline-first classroom software** with Pocket Pathshala.
+In KiCad, I've traced a carry through a four-bit adder, sampled a sine wave, and watched a MOSFET switch a resistive load. My software projects tackle different constraints. **MiBand Navigator** fits turn-by-turn directions onto a small wearable display, and **Pocket Pathshala** keeps maths practice usable when the classroom loses internet access.
 
-> **Current signal** · Building Android apps and working on startup web projects with Claude and Codex while strengthening my core electronics fundamentals. **VLSI is next**, with embedded systems planned for later.
+I'm currently studying semiconductor devices, digital logic, and PCB design. Alongside that, I use Claude and Codex to build Android apps and work on web projects for a startup. **VLSI comes next**, with embedded systems planned for later.
 
-
-
-## `02 / SELECTED BUILDS`
+## Project showcase
 
 <table>
   <tr>
@@ -97,7 +101,7 @@ I build across **core electronics, Android, and the web**. My work spans **KiCad
 
 <p align="center"><strong><a href="https://github.com/satvikpandurangi?tab=repositories">Explore the full project archive ↗</a></strong></p>
 
-## `03 / TOOLS AND WORKFLOW`
+## Tools and technologies
 
 <p align="center">
   <img alt="KiCad" src="https://img.shields.io/badge/KiCad-334C91?style=for-the-badge&logo=kicad&logoColor=white">
@@ -109,13 +113,33 @@ I build across **core electronics, Android, and the web**. My work spans **KiCad
   <img alt="Codex" src="https://img.shields.io/badge/Codex-23354E?style=for-the-badge">
 </p>
 
-| Work | Tools |
+| Area | Stack |
 | --- | --- |
-| Circuit simulation and PCB learning | KiCad, ngspice, ExpressPCB |
-| Android and web development | Kotlin, Jetpack Compose, TypeScript, JavaScript |
-| AI-assisted prototyping | Claude and Codex |
+| Circuit design and simulation | KiCad, ngspice, SPICE, 74LS logic. Learning PCB design with KiCad and ExpressPCB. |
+| Electronics prototypes | ESP32, Arduino framework, PlatformIO, C and C++ |
+| Android and mobile | Kotlin, Java, Android Studio, Android SDK, AndroidX, Jetpack Compose, Material 3, Gradle, Capacitor, React Native, Expo, Expo Router, Google Maps integration |
+| Web and browser | HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, React Router, Tailwind CSS, Bootstrap, service workers, progressive web apps, Manifest V3 browser extensions |
+| Backends and app data | Python, Node.js, Express, Fastify, FastAPI, Streamlit, Uvicorn, REST APIs, WebSockets, Socket.IO, PostgreSQL, PL/pgSQL, Supabase, Firebase, Firestore, SQLite, libSQL, IndexedDB |
+| AI, vision, and scientific computing | Claude, Codex, Anthropic SDK, Gemini API, Vertex AI, MediaPipe, OpenCV, ONNX, TensorFlow Lite, scikit-learn, LightGBM, NumPy, pandas, SciPy |
+| Graphics and maps | WebGL, Three.js, React Flow, Recharts, Motion, Leaflet, MapLibre GL JS, GeoPandas, Shapely, OSMnx, geemap, Google Earth Engine |
+| Build, deployment, and testing | Git, GitHub Actions, GitHub Pages, Docker, Docker Compose, Vercel, Render, Cloudflare Workers, Wrangler, Playwright, Vitest, Jest, pytest |
 
-## `04 / 3D CONTRIBUTION BOARD`
+<details>
+<summary><strong>More libraries, integrations, and build tools</strong></summary>
+
+- **Platform and build files** · Swift and Swift Package Manager, CMake, Make, PowerShell, shell, Windows batch, Go templates, Mako, Procfiles
+- **Build and package tooling** · npm, pnpm, Bun, Turborepo, esbuild, tsx, PostCSS, Autoprefixer, ESLint, Oxlint, Prettier, Ruff
+- **Mobile APIs and UI** · NotificationListenerService, AndroidX AppCompat, Lifecycle and SplashScreen, Expo Speech, React Native Web, AsyncStorage
+- **Components, state, and forms** · Radix UI, Base UI, shadcn/ui, Lucide, Fontsource, TanStack Query, Zustand, React Hook Form, Zod, Pydantic, Pydantic Settings
+- **Database and storage libraries** · SQLAlchemy, Alembic, pgvector, PGlite, aiosqlite, sql.js, Dexie, psycopg, node-postgres
+- **Auth and network libraries** · bcryptjs, JSON Web Tokens, Helmet, CORS, Express rate limiting, Multer, DOMPurify, Svix, Google Drive API, Requests, HTTPX, python-socketio
+- **Documents, QR, and media** · PDF.js, pdf-lib, ReportLab, SheetJS, Tesseract.js, pytesseract, jsQR, html5-qrcode, QRCode, react-markdown, KaTeX, Pillow, PyAV
+- **Scientific and system libraries** · xarray, netCDF4, PyArrow, Matplotlib, psutil, mss, pywin32
+- **Testing and accessibility** · axe-core, Supertest, Puppeteer, JUnit, Espresso, AndroidX Test Runner, Compose UI Test, React Native Testing Library, pytest-cov, pytest-mock, fake-indexeddb
+
+</details>
+
+## Contribution map
 
 <p align="center">
   <a href="https://github.com/satvikpandurangi#js-contribution-activity">
@@ -123,7 +147,7 @@ I build across **core electronics, Android, and the web**. My work spans **KiCad
   </a>
 </p>
 
-## `05 / DEVELOPMENT TELEMETRY`
+## GitHub activity
 
 <p align="center">
   <img src="./assets/development-telemetry.svg" width="1080" alt="GitHub contributions, active days, longest streak, weekly activity, and public repository language counts.">
@@ -131,7 +155,7 @@ I build across **core electronics, Android, and the web**. My work spans **KiCad
 
 <p align="center"><sub>Charts use GitHub's contribution calendar and public repository data. <a href="https://github.com/satvikpandurangi/satvikpandurangi/actions/workflows/profile-activity.yml">The daily refresh runs on GitHub Actions.</a></sub></p>
 
-## `06 / CONNECT`
+## Get in touch
 
 <p align="center">I'm open to collaborating on circuit simulation, PCB design, and projects that bring hardware and software together.</p>
 
