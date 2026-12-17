@@ -236,6 +236,8 @@ I'm currently studying semiconductor devices, digital logic, and PCB design. Alo
   </a>
 </p>
 
+[![ashy](https://ashyftw.pages.dev/v1/embed/satvikpandurangi07.svg)](https://ashyftw.pages.dev/u/satvikpandurangi07)
+
 ## GitHub activity
 
 <p align="center">
