@@ -26,12 +26,12 @@
 
 ## Circuits and software
 
-```systemverilog
-package satvik_notebook;
-  localparam string STUDY = "Electronics and Communication Engineering";
-  localparam string BASE  = "Hubballi, Karnataka, India";
-  localparam string ROLE  = "ECE student building Android and web apps";
-
+```verilog
+module satvik_notebook;
+  localparam string ROLE   = "ECE student building Android and web apps";
+  localparam string DEGREE = "B.Tech ECE ";
+  localparam string BASE   = "Hubballi, Karnataka, India";
+  
   localparam string REGULAR_TOOLS [0:3] = '{
     "KiCad", "ngspice", "Kotlin", "TypeScript"
   };
@@ -45,7 +45,7 @@ package satvik_notebook;
   };
 
   localparam string PRACTICE = "Prototype an idea and check how it behaves.";
-endpackage
+endmodule
 ```
 
 In KiCad, I've traced a carry through a four-bit adder, sampled a sine wave, and watched a MOSFET switch a resistive load. My software projects tackle different constraints. **MiBand Navigator** fits turn-by-turn directions onto a small wearable display, and **Pocket Pathshala** keeps maths practice usable when the classroom loses internet access.
